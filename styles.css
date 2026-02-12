@@ -68,6 +68,7 @@ a {
 	padding: 0.7rem 5rem;
 	margin: 1rem;
 	border-radius: 0.4rem;
+	transition: all 0.3s ease-in-out;
 }
 
 a:hover {
