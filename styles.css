@@ -4,6 +4,8 @@
 	--Grey-700: hsl(0, 0%, 20%);
 	--Grey-800: hsl(0, 0%, 12%);
 	--Grey-900: hsl(0, 0%, 8%);
+	--font-color3: rgb(167, 167, 167);
+	--font-color4: hsl(0, 0%, 0%);
 }
 
 * {
@@ -47,7 +49,7 @@ body {
 }
 
 .job-subtitle {
-	color: rgb(167, 167, 167);
+	color: var(--font-color3);
 	font-size: 12px;
 	margin-bottom: 1.4rem;
 }
@@ -66,4 +68,9 @@ a {
 	padding: 0.7rem 5rem;
 	margin: 1rem;
 	border-radius: 0.4rem;
+}
+
+a:hover {
+	background-color: var(--font-color1);
+	color: var(--font-color4);
 }
