@@ -1,0 +1,19 @@
+:root {
+	--font-color1: hsl(75, 94%, 57%);
+	--font-color2: hsl(0, 0%, 100%);
+	--Grey: hsl(0, 0%, 20%);
+	--Grey: hsl(0, 0%, 12%);
+	--Grey: hsl(0, 0%, 8%);
+}
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: grid;
+	place-content: center;
+	min-height: 100vh;
+}
