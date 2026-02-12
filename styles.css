@@ -23,6 +23,14 @@ body {
 .container {
 	text-align: center;
 	background-color: var(--Grey-800);
+	padding: 1rem;
+	border-radius: 0.7rem;
+}
+
+.profile-img {
+	width: 30%;
+	border-radius: 50%;
+	margin-bottom: 1rem;
 }
 
 .social-media {
@@ -34,5 +42,6 @@ a {
 	text-decoration: none;
 	background-color: var(--Grey-700);
 	padding: 0.5rem 0;
-	margin: 0.8rem 2rem;
+	margin: 1rem;
+	border-radius: 0.4rem;
 }
